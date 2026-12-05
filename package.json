@@ -196,7 +196,7 @@
     "cronstrue": "^3.13.0",
     "date-fns": "^3.6.0",
     "diff": "^8.0.3",
-    "dompurify": "^3.4.12",
+    "dompurify": "^3.5.0",
     "drizzle-orm": "^0.45.2",
     "electron-updater": "^6.8.9",
     "fast-json-stringify": "^6.4.0",
