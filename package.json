@@ -236,7 +236,7 @@
     "tailwindcss-animate": "^1.0.7",
     "terminal-platform-node": "file:vendor/terminal-platform/terminal-platform-node-stub",
     "unified": "^11.0.5",
-    "ws": "^8.21.0",
+    "ws": "^8.23.0",
     "yaml": "^2.9.0",
     "yet-another-react-lightbox": "^3.29.1",
     "zustand": "^4.5.0"
